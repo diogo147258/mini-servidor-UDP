@@ -1,0 +1,9 @@
+[2026-11-26 21:57:12] [0.0.0.0:1500] [INICIO] [OK] pasta C:\Users\Diogo Lopes\Documents\Sistemas distribuidos\trab\servidorUDP\src\arquivos
+[2026-11-26 21:57:14] [192.168.1.10:63448] [REGISTER] [OK] cliente diogo@Diogo conectado
+[2026-11-26 21:57:23] [127.0.0.1:63084] [REGISTER] [OK] cliente Diogo Lopes@DESKTOP-AU4479M conectado
+[2026-11-26 21:57:33] [127.0.0.1:58944] [UPLOAD] [INICIO] transf 1: ComputacaoGrafica.zip (329761 bytes, 323 fragmentos)
+[2026-11-26 21:57:34] [127.0.0.1:58944] [UPLOAD] [OK] transf 1: ComputacaoGrafica.zip salvo
+[2026-11-26 21:57:34] [192.168.1.10:63448] [UPDATE_LIST] [OK] lista enviada
+[2026-11-26 21:57:34] [127.0.0.1:63084] [UPDATE_LIST] [OK] lista enviada
+[2026-11-26 21:57:42] [127.0.0.1:54263] [DOWNLOAD] [INICIO] transf 2: ComputacaoGrafica.zip (329761 bytes, 323 fragmentos)
+[2026-11-26 21:57:42] [127.0.0.1:54263] [DOWNLOAD] [OK] transf 2: ComputacaoGrafica.zip enviado
